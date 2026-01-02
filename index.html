@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORGINAL PHONE | اورجينال فون</title>
+
+<style>
+:root{
+    --main:#0a58ca;
+    --text:#222;
+    --offer:#e63946;
+}
+
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    font-family:"Segoe UI", Tahoma, sans-serif;
+    direction:rtl;
+    color:var(--text);
+    min-height:100vh;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(10,88,202,0.15), transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(0,0,0,0.08), transparent 40%),
+        repeating-linear-gradient(
+            45deg,
+            rgba(10,88,202,0.03),
+            rgba(10,88,202,0.03) 12px,
+            transparent 12px,
+            transparent 24px
+        ),
+        linear-gradient(135deg,#eef2f7,#dfe9f3);
+}
+
+/* ===== HEADER ===== */
+header{
+    text-align:center;
+    padding:110px 20px 70px;
+}
+
+header img{
+    width:170px;
+    background:#fff;
+    padding:18px;
+    border-radius:24px;
+    box-shadow:0 18px 40px rgba(0,0,0,0.18);
+}
+
+header h1{
+    margin:30px 0 10px;
+    font-size:48px;
+    color:var(--main);
+}
+
+header p{
+    font-size:20px;
+    color:#555;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:60px 25px;
+    max-width:1200px;
+    margin:0 auto 40px;
+    background:transparent;
+}
+
+.title{
+    text-align:center;
+    font-size:34px;
+    color:var(--main);
+    margin-bottom:50px;
+}
+
+/* ===== FEATURES ===== */
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.feature{
+    background:#fff;
+    padding:40px 30px;
+    border-radius:26px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    transition:0.35s;
+}
+
+.feature:hover{ transform:translateY(-12px); }
+
+.feature h3{
+    color:var(--main);
+    margin:15px 0 10px;
+}
+
+/* ===== OFFERS ===== */
+.offers{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.offer{
+    background:#fff;
+    padding:30px;
+    border-radius:26px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+    position:relative;
+    text-align:center;
+}
+
+.offer-badge{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:var(--offer);
+    color:#fff;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.offer h4{
+    margin:30px 0 10px;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#888;
+    font-size:15px;
+}
+
+.new-price{
+    color:var(--offer);
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* ===== PRODUCTS ===== */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:#fff;
+    border-radius:22px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+.product img{
+    width:100%;
+    max-height:160px;
+    object-fit:contain;
+}
+
+.product span{
+    color:var(--main);
+    font-weight:bold;
+}
+
+/* ===== CONTACT FLOAT ===== */
+.contact-bar{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.contact-bar a{
+    background:var(--main);
+    color:#fff;
+    padding:14px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:30px 20px;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="./logo.png.jpg">
+    <h1>ORGINAL PHONE</h1>
+    <p>Everything related to the phone</p>
+</header>
+
+<section>
+    <h2 class="title">خدماتنا</h2>
+    <div class="features">
+        <div class="feature">📱<h3>بيع الجوالات</h3><p>أجهزة أصلية بضمان</p></div>
+        <div class="feature">🛠️<h3>الصيانة</h3><p>سريعة واحترافية</p></div>
+        <div class="feature">🎧<h3>الإكسسوارات</h3><p>أحدث الموديلات</p></div>
+        <div class="feature">🔓<h3>الخدمات البرمجية</h3><p>حلول تقنية متكاملة</p></div>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">🔥 العروض الحالية</h2>
+    <div class="offers">
+        <div class="offer">
+            <div class="offer-badge">عرض خاص</div>
+            <h4>iPhone 14 Pro</h4>
+            <div class="old-price">4200 ريال</div>
+            <div class="new-price">3799 ريال</div>
+        </div>
+        <div class="offer">
+            <div class="offer-badge">خصم</div>
+            <h4>Samsung S23</h4>
+            <div class="old-price">3500 ريال</div>
+            <div class="new-price">2999 ريال</div>
+        </div>
+        <div class="offer">
+            <div class="offer-badge">لفترة محدودة</div>
+            <h4>سماعات AirPods</h4>
+            <div class="old-price">850 ريال</div>
+            <div class="new-price">599 ريال</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">منتجات مميزة</h2>
+    <div class="products">
+        <div class="product">
+            <img src="https://via.placeholder.com/200">
+            <h4>iPhone 15</h4>
+            <span>ابتداءً من 3500 ريال</span>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/200">
+            <h4>Samsung S24</h4>
+            <span>ابتداءً من 3200 ريال</span>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/200">
+            <h4>Xiaomi 14</h4>
+            <span>ابتداءً من 2100 ريال</span>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 ORGINAL PHONE – جميع الحقوق محفوظة
+</footer>
+
+<div class="contact-bar">
+    <a href="tel:0501283926">📞</a>
+    <a href="https://wa.me/966501283926">💬</a>
+</div>
+
+</body>
+</html>
